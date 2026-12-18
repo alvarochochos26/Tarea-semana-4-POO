@@ -1,5 +1,7 @@
 # Sistema básico de restaurante
 
+## Autor
+
 Alvaro Lisandro Chochos Astudillo
 
 ## Descripción
