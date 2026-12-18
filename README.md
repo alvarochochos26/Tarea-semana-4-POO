@@ -1,6 +1,6 @@
 # Sistema básico de restaurante
 
-Alvaro LIsandro Chochos Astudillo
+Alvaro Lisandro Chochos Astudillo
 
 ## Descripción
 Programa en Python que registra los productos y los clientes de un restaurante y los muestra por consola. Está hecho con programación orientada a objetos y dividido en módulos.
