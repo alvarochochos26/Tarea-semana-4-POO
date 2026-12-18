@@ -16,10 +16,16 @@ restaurante_app/
 └── main.py
 ```
 
-- `producto.py`: clase `Producto`, con nombre, categoría y precio.
-- `cliente.py`: clase `Cliente`, con nombre, cédula y mesa.
-- `restaurante.py`: clase `Restaurante`, que guarda las listas de productos y clientes y los muestra.
-- `main.py`: crea los objetos, los agrega al restaurante y ejecuta el programa.
+## Clases
+
+### Producto
+Representa los productos que ofrece el restaurante.
+
+### Cliente
+Representa a los clientes registrados.
+
+### Restaurante
+Gestiona los productos y clientes del sistema.
 
 ## Cómo ejecutarlo
 ```
